@@ -18,7 +18,7 @@
 
 ### Learning Goal
 
-> To learn how to harness and optimize on-device large language models for practical real-world applications by investigating how model selection, quantization, prompt design, and context management affect response quality and device resource use.
+> To learn how language models can be made reliable and persistent within limited resources by investigating how the harness affects their performance.
 
 ### Product Goal
 

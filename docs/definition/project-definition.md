@@ -6,7 +6,7 @@
 
 ## Learning Goal
 
-> To learn how small language models can be made reliable and persistent within a phone’s limited resources by investigating how model selection, quantization, context management, and prompt design affect memory retention, factual grounding, and response performance on a real device.
+> To learn how language models can be made reliable and persistent within limited resources by investigating how the harness affects their performance.
 
 ## Product Goal
 
