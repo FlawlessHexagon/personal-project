@@ -1,0 +1,9 @@
+# Criterion A Draft
+
+## Interests
+
+As a little kid, I saw my cousin play the legendary video game Minecraft at my grandparents' house and quickly became fascinated by the sheer possibilities of creation in the game; the fact that I could create whatever I wanted within the given circumstance blew my mind. As I kept doing what had drawn me to Minecraft in the first place - creating things - I frequently encountered the software field from modding the game. Naturally, I gained knowledge of fundamental concepts such as files, operating systems, processes, and system resources. Time passed, and ChatGPT was released in November 2022. Even after this historical event, my level of interest in AI was near non-existent; I mostly tinkered with Minecraft mods while focusing on school work, not at the level of creating solutions for my own needs. However, the advent of MCP in late 2024 changed everything. Models have become more powerful than ever because the surrounding software, often referred to as the "harness," gave the models access to relevant information and tools. This revolutionary tool and the unfolding possibilities drew me toward harness engineering, the work of building that surrounding software. Since then, I have explored AI, gaining basic knowledge and creating a few practical products. My understanding in this area has expanded considerably - but not to a level of deep professionalism. I wanted hands-on experience building a harness for my own use, creating a solution within constraints just as I had done when modding Minecraft in my childhood. Given this opportunity to spend a good amount of time on a single project, I can gain both professional knowledge and practical experience by building my own harness.
+
+## Learning Goal
+
+Synthesizing my demands for knowledge and understanding, 
