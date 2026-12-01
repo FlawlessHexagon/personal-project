@@ -9,9 +9,9 @@ Even after ChatGPT was released in November 2022, I had little interest in AI. H
 Since then, I have explored the fields of AI and built a few practical projects using some of the basic machine learning skills gained in past bootcamps. Those experiences gave me a basic understanding of how language models work and expanded my understanding in this area considerably. As I spent more time exploring, it also began to shape decisions about my future, from the subjects I chose for the Diploma Programme to what I wanted to study at university. Given this opportunity, I wanted to explore an area that I would be pursuing beyond school.
 
 I wanted hands-on experience building a harness for my own use, creating a solution within constraints just as I had done when modding Minecraft in my childhood; but this time, building around a small language model running on a phone with limited computational power. Personal Project gave me the time to build a harness myself and test how my design choices affected the results. Undergoing through those choices would deepen my understanding of how systems work and help me develop the skills to build them myself. Building AI systems had become a career goal for me, and this project would be a step toward that goal.
+
 ## Learning Goal
 
-Synthesizing my demands for knowledge and understanding as stated, I've decided to learn how language models can be made reliable and persistent within limited resources by investigating how the harness affects their performance. Ideally, a solid understanding of the underlying mechanisms and architectures of harnesses should be the takeaway from this project.
-
+Synthesizing my interests and motivation for expansion of knowledge and gaining practical experiences on fields of AI, I've decided to learn how language models can be made reliable and persistent within limited resources by investigating how the harness affects their performance. Rather than scoping down to highly specific technicalities such as context pruning and quantizations, I have set the learning goal to aim for a general understanding of how different components of a harness harmonizes together to support a language model on restricted circumstances. The preliminary research and product creation will develop both my theoretical knowledge and practical experience.
 ## Product Goal
 
