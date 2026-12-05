@@ -2,12 +2,12 @@
 
 ## Phase Table
 
-| **ID** | **Title**                              | **Description**                                                                                  | **Deadline** | **Status**  |
-| ------ | -------------------------------------- | ------------------------------------------------------------------------------------------------ | ------------ | ----------- |
-| AP-01  | Planning                               | Establish project definition, define product success criteria, and plan out a series of actions. | 2026-11-02   | Completed   |
-| AP-02  | Model and Harness Development          |                                                                                                  | 2026-12-16   | In Progress |
-| AP-03  | Application Development and Evaluation |                                                                                                  | 2027-02-02   | Not Started |
-| AP-04  | Reporting and Presentation             |                                                                                                  | 2027-03-16   | Not Started |
+| **ID** | **Title**                              | **Description**                                                                                                                    | **Deadline** | **Status**  |
+| ------ | -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ------------ | ----------- |
+| AP-01  | Planning                               | Establish project definition, define product success criteria, and plan out a series of actions.                                   | 2026-11-02   | Completed   |
+| AP-02  | Model and Harness Development          | Research and investigate on model and harness performance and derive the sub-ideal setup to implement in the application in AP-03. | 2026-12-16   | In Progress |
+| AP-03  | Application Development and Evaluation | Build application using results from AP-02, then iteratively evaluate and apply final fixes and complete the product.              | 2027-02-02   | Not Started |
+| AP-04  | Reporting and Presentation             |                                                                                                                                    | 2027-03-16   | Not Started |
 
 ## Tasks Table
 
@@ -21,27 +21,27 @@
 
 ### AP-02: Model and Harness Development
 
-| **ID**   | **Title**                                                                | **Description** | **Linked Success Criteria** | **Target Completion Date** | **Status**  |
-| -------- | ------------------------------------------------------------------------ | --------------- | --------------------------- | -------------------------- | ----------- |
-| AP-02-01 | Research on-device models, runtimes, and quantization options            |                 | SC-03, SC-05                | 2026-11-15                 | In progress |
-| AP-02-02 | Research persistent memory, context management, and grounding approaches |                 | SC-04, SC-07                | 2026-11-15                 | In Progress |
-| AP-02-03 | Define evaluation tasks, test conditions, and thresholds                 |                 | SC-04, SC-05, SC-07         | 2026-11-18                 | Not Started |
-| AP-02-04 | Build an experimental harness and establish baseline results             |                 | SC-03-03, SC-07             | 2026-11-25                 | Not Started |
-| AP-02-05 | Experiment with model and harness configurations                         |                 | SC-04, SC-05                | 2026-12-05                 | Not Started |
-| AP-02-06 | Evaluate results and iteratively improve the harness                     |                 | SC-07                       | 2026-12-13                 | Not Started |
-| AP-02-07 | Validate the selected model and harness against required thresholds      |                 | SC-04, SC-05, SC-07         | 2026-12-16                 | Not Started |
+| **ID**   | **Title**                                                                | **Description**                                                                                                                                                                                                                                | **Linked Success Criteria** | **Target Completion Date** | **Status**  |
+| -------- | ------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | -------------------------- | ----------- |
+| AP-02-01 | Research on-device models, runtimes, etc                                 | Compare models and runtimes for the target Android phone, considering a range of baseline circumstances.                                                                                                                                       | SC-03, SC-05                | 2026-11-15                 | In progress |
+| AP-02-02 | Research persistent memory, context management, and grounding approaches | Research a range of technical solutions and studies on language model performance related to memory and context.                                                                                                                               | SC-04, SC-07                | 2026-11-15                 | In Progress |
+| AP-02-03 | Define evaluation tasks, test conditions, and thresholds                 | Decide what evidence will show whether the model and harness meet the project’s goals for memory, long context understanding, and response speed. Set the test conditions and passing thresholds in advance so results can be compared fairly. | SC-04, SC-05, SC-07         | 2026-11-18                 | Not Started |
+| AP-02-04 | Build an experimental harness and establish baseline results             | Build a first working version of the harness and record how it performs on the target phone. Use these results as a reference for judging whether later changes improve the system.                                                            | SC-03-03, SC-07             | 2026-11-25                 | Not Started |
+| AP-02-05 | Experiment with model and harness configurations                         | Try a range of model and harness configurations to understand the trade-offs between response quality, speed, and resource use. Record the results so promising changes can be carried into the next round.                                    | SC-04, SC-05                | 2026-12-05                 | Not Started |
+| AP-02-06 | Evaluate results and iteratively improve the harness                     | Look for recurring problems in the experiment results, such as missing relevant details or relying on outdated notes. Refine the harness in rounds and use the results of each round to decide what to improve next.                           | SC-07                       | 2026-12-13                 | Not Started |
+| AP-02-07 | Validate the selected model and harness against required thresholds      | Test the selected model and harness on the target phone under the agreed conditions in AP-02-03. Record which thresholds it meets and which limitations need to be considered when integrating it into the Android app.                        | SC-04, SC-05, SC-07         | 2026-12-16                 | Not Started |
 
 ### AP-03: Application Development and Evaluation
 
-| **ID**   | **Title**                                                                | **Description** | **Linked Success Criteria**                   | **Target Completion Date** | **Status**  |
-| -------- | ------------------------------------------------------------------------ | --------------- | --------------------------------------------- | -------------------------- | ----------- |
-| AP-03-01 | Research and select an application framework                             |                 | N/A                                           | 2026-12-19                 | Not Started |
-| AP-03-02 | Design application architecture, local data storage, and core user flows |                 | SC-03, SC-06                                  | 2026-12-23                 | Not Started |
-| AP-03-03 | Build core note-taking functions and integrate the harness               |                 | SC-01-01, SC-01-04, SC-03-01, SC-03-02        | 2027-01-13                 | Not Started |
-| AP-03-04 | Implement remaining product requirements by priority                     |                 | SC-02-01, SC-02-04, SC-03-04, SC-06-03, SC-08 | 2027-01-20                 | Not Started |
-| AP-03-05 | Evaluate the complete application against success criteria               |                 | SC-01, SC-08                                  | 2027-01-27                 | Not Started |
-| AP-03-06 | Address identified issues and repeat affected evaluations                |                 | Criteria affected by identified issues        | 2027-01-31                 | Not Started |
-| AP-03-07 | Complete product                                                         |                 | N/A                                           | 2027-02-02                 | Not Started |
+| **ID**   | **Title**                                                                | **Description**                                                                                                                                                                              | **Linked Success Criteria**                   | **Target Completion Date** | **Status**  |
+| -------- | ------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- | -------------------------- | ----------- |
+| AP-03-01 | Research and select an application framework                             | Use the results from AP-02 to compare Android frameworks. Choose one that can run the selected model and harness on the target phone and support the app’s core features.                    | N/A                                           | 2026-12-19                 | Not Started |
+| AP-03-02 | Design application architecture, local data storage, and core user flows | Decide how the interface, local note storage, and harness will work together. Map how users will manage their notes and ask questions about what they’ve saved.                              | SC-03, SC-06                                  | 2026-12-23                 | Not Started |
+| AP-03-03 | Build core note-taking functions and integrate the harness               | Build the core note-taking features and connect the harness to the app’s local storage. Check that users can manage their notes and get answers based on them while offline.                 | SC-01-01, SC-01-04, SC-03-01, SC-03-02        | 2027-01-13                 | Not Started |
+| AP-03-04 | Implement remaining product requirements by priority                     | Use the success criteria priorities to decide the order of the remaining work, including setup guidance, note organization, export and restore, and proactive assistance.                    | SC-02-01, SC-02-04, SC-03-04, SC-06-03, SC-08 | 2027-01-20                 | Not Started |
+| AP-03-05 | Evaluate the complete application against success criteria               | Test the integrated app on the target phone and observe how users complete common tasks. Record which success criteria the app meets and where it falls short.                               | SC-01, SC-08                                  | 2027-01-27                 | Not Started |
+| AP-03-06 | Address identified issues and repeat affected evaluations                | Prioritize fixes based on how they affect core features and the success criteria. Repeat the affected tests to confirm that the fixes work and that other features still behave as expected. | Criteria affected by identified issues        | 2027-01-31                 | Not Started |
+| AP-03-07 | Complete product                                                         | Prepare the final build and confirm that it installs and runs on the target phone. Record any remaining limitations so the final report accurately reflects what the app can do.             | N/A                                           | 2027-02-02                 | Not Started |
 
 ### AP-04: Reporting and Presentation
 
