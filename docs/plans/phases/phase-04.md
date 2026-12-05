@@ -8,7 +8,7 @@ Create a realistic, date-specific action plan that sequences the remaining resea
 
 1. Identify Milestones and Constraints
 
-> Confirm fixed school deadlines, personal schedule constraints, and major project milestones. 
+> Confirm fixed school deadlines, personal schedule constraints, and major project milestones.
 
 2. Design Action Plan Structure
 
