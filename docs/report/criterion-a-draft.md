@@ -16,6 +16,15 @@ Synthesizing my interests and motivation for expansion of knowledge and gaining 
 
 ## Product Goal
 
+In order to achieve the learning goal through practical experience, I have decided "to create a minimal Android notes app that uses small language models running on-device to organize notes, answer questions grounded in stored information, and use that information proactively when relevant". One of the main reasons behind setting that objective bases on the fact that I aim to become an engineer, who's solving problems at given circumstances is the foundational skill to gain.
+
+
+
+If the process is aimed at the level of necessary, creating a scientific report on model performance will be enough to achieve the objective. However, considering my personal interests and further specification in the learning goal - ...within limited resources... - the process can be aimed at the level of sufficiency, where the product goes beyond simply finding relationships and producing pieces of paper, but a practical product that fixes real human problems, just like what an engineer would do.
+
+
+
+
 In order to achieve the learning goal through practical experience, I have decided "to create a minimal Android notes app that uses small language models running on-device to organize notes, answer questions grounded in stored information, and use that information proactively when relevant". The reasoning behind setting that objective is that the process of creating it will not only require a substantial amount of preliminary research that expands my knowledge, but also provides real experience of harness designing decisions directly reflecting on the performance of the model, which was the primary demand stated in the learning goal. That in-person experience is the central emphasis of the product goal, meaning the more experiments and investigations done in the creation process would most likely result in additional progress to achieving the objective.
 
 The app's identity is a utilitarian note taking tool, and it's intended to function as an eloquent solution to traditional manual typing mobile note apps that required both human recording and retrieval. That is done through integration of local small language models that would help record notes, organize them structurally even on long contexts, and notifying the user about information proactively. As stated, it aims to resolve an issue, aligning with the motive behind the establishment of the learning goal: creating solutions for needs within limited circumstances. Alongside, the app's development platform is specified as Android, as the application's target user is currently myself who uses a Samsung S24+, running Android.
