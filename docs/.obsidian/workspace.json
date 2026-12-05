@@ -105,7 +105,8 @@
               "title": "project"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -284,14 +285,14 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "81faab4d8e07aa5e",
+  "active": "238449c3e5b4ab92",
   "lastOpenFiles": [
-    "definition/project-definition.md",
-    "report/criterion-a-draft.md",
-    "project.md",
+    "plans/research-plan.md",
     "definition/success-criteria.md",
     "plans/action-plan.md",
-    "plans/research-plan.md",
+    "report/criterion-a-draft.md",
+    "definition/project-definition.md",
+    "project.md",
     "document-process/proc-project-definition.md",
     "information/assessment-criteria.md",
     "plans/phases/phase-05.md",

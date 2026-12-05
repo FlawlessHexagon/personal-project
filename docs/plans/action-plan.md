@@ -2,22 +2,22 @@
 
 ## Phase Table
 
-| **ID** | **Title**                              | **Description** | **Deadline** | **Status**  |
-| ------ | -------------------------------------- | --------------- | ------------ | ----------- |
-| AP-01  | Planning                               |                 | 2026-11-02   | Completed   |
-| AP-02  | Model and Harness Development          |                 | 2026-12-16   | In Progress |
-| AP-03  | Application Development and Evaluation |                 | 2027-02-02   | Not Started |
-| AP-04  | Reporting and Presentation             |                 | 2027-03-16   | Not Started |
+| **ID** | **Title**                              | **Description**                                                                                  | **Deadline** | **Status**  |
+| ------ | -------------------------------------- | ------------------------------------------------------------------------------------------------ | ------------ | ----------- |
+| AP-01  | Planning                               | Establish project definition, define product success criteria, and plan out a series of actions. | 2026-11-02   | Completed   |
+| AP-02  | Model and Harness Development          |                                                                                                  | 2026-12-16   | In Progress |
+| AP-03  | Application Development and Evaluation |                                                                                                  | 2027-02-02   | Not Started |
+| AP-04  | Reporting and Presentation             |                                                                                                  | 2027-03-16   | Not Started |
 
 ## Tasks Table
 
 ### AP-01: Planning
 
-| **ID**   | **Title**                                    | **Description** | **Linked Success Criteria** | **Target Completion Date** | **Status** |
-| -------- | -------------------------------------------- | --------------- | --------------------------- | -------------------------- | ---------- |
-| AP-01-01 | Define project: learning goal & product goal |                 | N/A                         | 2026-09-10                 | Completed  |
-| AP-01-02 | Establish product success criteria           |                 | N/A                         | 2026-10-08                 | Completed  |
-| AP-01-03 | Arrange action plan                          |                 | N/A                         | 2026-11-05                 | Completed  |
+| **ID**   | **Title**                                    | **Description**                                                                                                                                                                                  | **Linked Success Criteria** | **Target Completion Date** | **Status** |
+| -------- | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------- | -------------------------- | ---------- |
+| AP-01-01 | Define project: learning goal & product goal | State what I want to learn, and what to create in order to achieve that learning goal.                                                                                                           | N/A                         | 2026-09-10                 | Completed  |
+| AP-01-02 | Establish product success criteria           | Specify the requirements the app should meet and what counts as passing each one. Specific numerical passing conditions must be defined after comprehensive research throughout AP-02 and AP-03. | N/A                         | 2026-10-08                 | Completed  |
+| AP-01-03 | Arrange action plan                          | Break the work into a nested phase-task structure, link relevant success criteria, and set target completion date.                                                                               | N/A                         | 2026-11-05                 | Completed  |
 
 ### AP-02: Model and Harness Development
 
