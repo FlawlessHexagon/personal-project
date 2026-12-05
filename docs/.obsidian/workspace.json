@@ -106,7 +106,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -285,11 +285,11 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "238449c3e5b4ab92",
+  "active": "9db3ffa2b74f9e1b",
   "lastOpenFiles": [
+    "plans/action-plan.md",
     "plans/research-plan.md",
     "definition/success-criteria.md",
-    "plans/action-plan.md",
     "report/criterion-a-draft.md",
     "definition/project-definition.md",
     "project.md",
