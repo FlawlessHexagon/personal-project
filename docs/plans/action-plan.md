@@ -7,7 +7,7 @@
 | AP-01  | Planning                               | Establish project definition, define product success criteria, and plan out a series of actions.                                   | 2026-11-02   | Completed   |
 | AP-02  | Model and Harness Development          | Research and investigate on model and harness performance and derive the sub-ideal setup to implement in the application in AP-03. | 2026-12-16   | In Progress |
 | AP-03  | Application Development and Evaluation | Build application using results from AP-02, then iteratively evaluate and apply final fixes and complete the product.              | 2027-02-02   | Not Started |
-| AP-04  | Reporting and Presentation             |                                                                                                                                    | 2027-03-16   | Not Started |
+| AP-04  | Reporting and Presentation             | Compile evidence and work from the entire project into a single comprehensive report and present it at school.                     | 2027-03-16   | Not Started |
 
 ## Tasks Table
 
