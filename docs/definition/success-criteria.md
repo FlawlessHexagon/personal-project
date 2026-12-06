@@ -54,11 +54,11 @@
 
 ### SC-05: Response performance - Service-level objectives
 
-| **ID**   | **Title**            | **Description**                                                    | **Target** | **Status**  |
-| -------- | -------------------- | ------------------------------------------------------------------ | ---------- | ----------- |
-| SC-05-01 | Model loading time   | Time from loading model until it is ready for a request            | TBD        | Not checked |
-| SC-05-02 | Time to first output | Time from submitting a question until the first output token       | TBD        | Not checked |
-| SC-05-03 | Total response time  | Time from submitting a question until the complete reponse appears | TBD        | Not checked |
+| **ID**   | **Title**            | **Description**                                                     | **Target** | **Status**  |
+| -------- | -------------------- | ------------------------------------------------------------------- | ---------- | ----------- |
+| SC-05-01 | Model loading time   | Time from loading model until it is ready for a request             | TBD        | Not checked |
+| SC-05-02 | Time to first output | Time from submitting a question until the first output token        | TBD        | Not checked |
+| SC-05-03 | Total response time  | Time from submitting a question until the complete response appears | TBD        | Not checked |
 
 ### SC-06: User experience - Usability metrics and targets
 
