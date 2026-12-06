@@ -133,7 +133,8 @@
               "title": "project"
             }
           }
-        ]
+        ],
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -312,12 +313,13 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "81faab4d8e07aa5e",
+  "active": "b708ad0ff3412d54",
   "lastOpenFiles": [
-    "report/criterion-a-draft.md",
     "report/criterion-b-draft.md",
     "plans/action-plan.md",
     "definition/success-criteria.md",
+    "plans/phases/phase-05.md",
+    "report/criterion-a-draft.md",
     "research/casp/CASP-checklist-case-control-study-October 2026.pdf",
     "research/casp/systematic-reviews-observational-studies.pdf",
     "research/casp/systematic-reviews-meta-analysis-rct.pdf",
@@ -334,7 +336,6 @@
     "plans/research-plan.md",
     "plans/phases/phase-04.md",
     "research/research-01/target-device.md",
-    "plans/phases/phase-05.md",
     "document-process/proc-project-definition.md",
     "information/assessment-criteria.md",
     "document-process/proc-research-01.md",
