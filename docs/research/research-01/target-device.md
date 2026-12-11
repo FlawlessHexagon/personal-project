@@ -39,6 +39,7 @@
   - Wired charging: Up to 45 W
   - Wireless charging: Up to 15 W
   - Reverse wireless charging: Up to 4.5 W
+
 ## Software - researched 2026/12/11
 
 - **Operating System**
