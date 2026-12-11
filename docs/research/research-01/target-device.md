@@ -39,6 +39,10 @@
   - Wired charging: Up to 45 W
   - Wireless charging: Up to 15 W
   - Reverse wireless charging: Up to 4.5 W
-## Software
+## Software - researched 2026/12/11
 
-- 
+- **Operating System**
+  - Android 17
+  - API level 37
+- **User Interface**
+  - Samsung One UI 9.0
