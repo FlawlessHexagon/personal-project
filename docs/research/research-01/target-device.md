@@ -28,5 +28,17 @@
   - Type: Dynamic AMOLED 2X
   - Color Depth: 16 M
   - Maximum Refresh Rate: 120 Hz
-
+- **Memory & Storage**
+  - RAM: 12 GB
+  - Internal Storage: 256 GB
+  - Storage Technology: UFS 4.0
+  - Expandable Storage: No microSD card slot
+- **Battery**
+  - Type: Lithium-ion
+  - Capacity: 4,900 mAh
+  - Wired charging: Up to 45 W
+  - Wireless charging: Up to 15 W
+  - Reverse wireless charging: Up to 4.5 W
 ## Software
+
+- 
