@@ -1,21 +1,24 @@
-# Target Device
+# Target Device: SM-S926N (S24+)
 
-## S24+
+## Hardware
+- **Processor**
+  Qualcomm Snapdragon 8 Gen 3
+	- Manufacturing process: 4 nm
+	- CPU: Qualcomm Kryo, 64-bit, 8 cores
+	- Prime core: 1 core, up to 3.4 GHz
+	- Performance cores: 5 cores, up to 3.2 GHz
+	- Efficiency cores: 2 cores, up to 2.3 GHz
+	- GPU: Qualcomm Adreno
+	- NPU: Qualcomm Hexagon with scalar, vector, and tensor accelerators
+	- AI precision support: INT4, INT8, INT16, and FP16
+- **Display**
+	- Dimensions: 158.5 x 75.9 x 7.7 mm
+	- Resolution: 3120 x 1440 (Quad HD+)
+	- Type: Dynamic AMOLED 2X 
+	- Color Depth: 16 M
+	- Maximum Refresh Rate: 120 Hz
+- 
 
-### OS
-Android 14, upgradable to Android 17, One UI 9, up to 7 major OS updates
 
-### Chipset
-Qualcomm SM8650-AC Snapdragon 8 Gen 3 (4 nm) - USA/Canada/ChinaExynos 2400 (4 nm) - International
+## Software
 
-### CPU
-- 8-core (1x3.39GHz Cortex-X4 & 3x3.1GHz Cortex-A720 & 2x2.9GHz Cortex-A720 & 2x2.2GHz Cortex-A520)
-- 10-core (1x3.2GHz Cortex-X4 & 2x2.9GHz Cortex-A720 & 3x2.6GHz Cortex-A720 & 4x1.95GHz Cortex-A520)
-
-### GPU
-Adreno 750 (1 GHz) - USA/Canada/ChinaXclipse 940 - International
-
-### Memory
-- 256GB 12GB RAM
-- 512GB 12GB RAM
-- UFS 4.0
