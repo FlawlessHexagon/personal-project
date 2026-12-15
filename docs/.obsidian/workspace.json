@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "research/research-01/exploratory-research-01.md",
+                "file": "feedback/03-second-supervisor-meeting/second-meeting-preparation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "exploratory-research-01"
+              "title": "second-meeting-preparation"
             }
           },
           {
@@ -288,6 +288,13 @@
   "active": "f5e36fb943d72531",
   "lastOpenFiles": [
     "plans/action-plan.md",
+    "feedback/03-second-supervisor-meeting/second-meeting-preparation.md",
+    "definition/success-criteria.md",
+    "plans/research-plan.md",
+    "definition/project-definition.md",
+    "feedback/03-second-supervisor-meeting/03-second-supervisor-meeting.md",
+    "feedback/02-first-supervisor-meeting/02-first-supervisor-meeting.md",
+    "feedback/03-second-supervisor-meeting",
     "research/research-01/exploratory-research-01.md",
     "plans/phases/phase-05.md",
     "research/research-02/exploratory-research-02.md",
@@ -296,10 +303,7 @@
     "plans/phases/phase-02.md",
     "plans/phases/phase-01.md",
     "plans/phases/phase-00.md",
-    "plans/research-plan.md",
     "research/research-01/target-device.md",
-    "definition/project-definition.md",
-    "definition/success-criteria.md",
     "project.md",
     "report/criterion-b-draft.md",
     "report/criterion-a-draft.md",
@@ -312,7 +316,6 @@
     "research/casp/economic-evaluation.pdf",
     "research/casp/diagnostic-test.pdf",
     "research/casp/cross-sectional-study.pdf",
-    "research/casp/cohort-study.pdf",
     "information/atl-skills.md",
     "document-process/proc-project-definition.md",
     "information/assessment-criteria.md",
@@ -320,9 +323,6 @@
     "document-process/proc-action-plan-framework.md",
     "process-journal/pj-temp.md",
     "bibliography-raw.md",
-    "file:/Users/home/Downloads/[Dawon Kim] Research Document.md",
-    "temp.md",
-    "document-process/proc-action-plan-development.md",
     "Untitled.canvas",
     "feedback/01-panel/panel-notes.jpeg",
     "feedback/01-panel/panel-chris.jpeg",
