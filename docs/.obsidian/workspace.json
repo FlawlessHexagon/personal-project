@@ -134,7 +134,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -313,15 +313,15 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "a517b77b3607d0be",
+  "active": "7dc613af7f662056",
   "lastOpenFiles": [
-    "feedback/03-second-supervisor-meeting/second-meeting-preparation.md",
-    "feedback/03-second-supervisor-meeting/03-second-supervisor-meeting.md",
     "research/research-01/exploratory-research-01.md",
-    "definition/project-definition.md",
     "definition/success-criteria.md",
+    "feedback/03-second-supervisor-meeting/second-meeting-preparation.md",
     "plans/action-plan.md",
     "plans/phases/phase-05.md",
+    "feedback/03-second-supervisor-meeting/03-second-supervisor-meeting.md",
+    "definition/project-definition.md",
     "feedback/02-first-supervisor-meeting/02-first-supervisor-meeting.md",
     "plans/research-plan.md",
     "feedback/03-second-supervisor-meeting",
